@@ -519,5 +519,18 @@
       "2027-12-06": "*",
       "2027-12-08": "*"
     }
+  },
+  "apps": {
+    "rienda": {
+      "verifactu": "VeriFactu será obligatorio para autónomos desde el 1 de julio de 2027 (sociedades: 1 de enero de 2027), según el Real Decreto-ley 15/2025. RIENDA lo conectará antes de esa fecha.",
+      "avisos": [
+        {
+          "id": "2026-12-13-verifactu",
+          "fecha": "13/12/2026",
+          "titulo": "VeriFactu: obligatorio para autónomas desde el 1 de julio de 2027",
+          "texto": "Es la fecha que fija el Real Decreto-ley 15/2025. Se ha anunciado un posible nuevo retraso, pero mientras no salga en el BOE, la fecha vigente es esa. Te avisaremos aquí si cambia."
+        }
+      ]
+    }
   }
 }
