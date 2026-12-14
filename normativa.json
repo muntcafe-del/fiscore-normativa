@@ -1,0 +1,413 @@
+{
+  "esquema": 1,
+  "version": "2026.12.14",
+  "revisada": "14 dic 2026",
+  "irpf": {
+    "estatal": [
+      [
+        12450,
+        0.095
+      ],
+      [
+        20200,
+        0.12
+      ],
+      [
+        35200,
+        0.15
+      ],
+      [
+        60000,
+        0.185
+      ],
+      [
+        300000,
+        0.225
+      ],
+      [
+        null,
+        0.245
+      ]
+    ],
+    "ahorro": [
+      [
+        6000,
+        0.19
+      ],
+      [
+        50000,
+        0.21
+      ],
+      [
+        200000,
+        0.23
+      ],
+      [
+        300000,
+        0.27
+      ],
+      [
+        null,
+        0.3
+      ]
+    ],
+    "reduccionTrabajo": {
+      "u1": 14852,
+      "max": 7302,
+      "u2": 17673.52,
+      "c1": 1.75,
+      "base2": 2364.34,
+      "c2": 1.14,
+      "u3": 19747.5
+    },
+    "minimos": {
+      "personal": 5550,
+      "mas65": 1150,
+      "mas75": 1400,
+      "hijos": [
+        2400,
+        2700,
+        4000,
+        4500
+      ],
+      "menor3": 2800
+    },
+    "otrosGastos": 2000
+  },
+  "autonomos": {
+    "tipo": 0.315,
+    "tarifaPlana": 80,
+    "tramos": [
+      [
+        1,
+        "Reducida 1",
+        0.0,
+        670.0,
+        653.59,
+        718.94
+      ],
+      [
+        2,
+        "Reducida 2",
+        670.0,
+        900.0,
+        718.95,
+        900.0
+      ],
+      [
+        3,
+        "Reducida 3",
+        900.0,
+        1166.7,
+        849.67,
+        1166.7
+      ],
+      [
+        4,
+        "General 1",
+        1166.7,
+        1300.0,
+        950.98,
+        1300.0
+      ],
+      [
+        5,
+        "General 2",
+        1300.0,
+        1500.0,
+        960.78,
+        1500.0
+      ],
+      [
+        6,
+        "General 3",
+        1500.0,
+        1700.0,
+        960.78,
+        1700.0
+      ],
+      [
+        7,
+        "General 4",
+        1700.0,
+        1850.0,
+        1143.79,
+        1850.0
+      ],
+      [
+        8,
+        "General 5",
+        1850.0,
+        2030.0,
+        1209.15,
+        2030.0
+      ],
+      [
+        9,
+        "General 6",
+        2030.0,
+        2330.0,
+        1274.51,
+        2330.0
+      ],
+      [
+        10,
+        "General 7",
+        2330.0,
+        2760.0,
+        1356.21,
+        2760.0
+      ],
+      [
+        11,
+        "General 8",
+        2760.0,
+        3190.0,
+        1437.91,
+        3190.0
+      ],
+      [
+        12,
+        "General 9",
+        3190.0,
+        3620.0,
+        1519.61,
+        3620.0
+      ],
+      [
+        13,
+        "General 10",
+        3620.0,
+        4050.0,
+        1601.31,
+        4050.0
+      ],
+      [
+        14,
+        "General 11",
+        4050.0,
+        6000.0,
+        1732.03,
+        5101.2
+      ],
+      [
+        15,
+        "General 12",
+        6000.0,
+        null,
+        1928.1,
+        5101.2
+      ]
+    ]
+  },
+  "paises": {
+    "ES": {
+      "iva": [
+        [
+          "General",
+          0.21
+        ],
+        [
+          "Reducido",
+          0.1
+        ],
+        [
+          "Superreducido",
+          0.04
+        ]
+      ],
+      "renta": "IRPF progresivo: escala estatal del 9,5 % al 24,5 % más la escala de cada comunidad; tipo marginal máximo entre el 45 % y el 54 % según la comunidad. Ahorro: del 19 % al 30 %.",
+      "sociedades": "25 % general. 15 % para entidades de nueva creación (primer periodo con base positiva y el siguiente). Tipos reducidos para microempresas."
+    },
+    "DE": {
+      "iva": [
+        [
+          "General",
+          0.19
+        ],
+        [
+          "Reducido",
+          0.07
+        ]
+      ],
+      "renta": "Escala progresiva del 14 % al 42 %, y 45 % para rentas muy altas. Recargo de solidaridad solo en rentas altas.",
+      "sociedades": "15 % más el 5,5 % de solidaridad sobre la cuota (15,825 %), más el impuesto municipal sobre actividades (Gewerbesteuer). En total, alrededor del 30 %."
+    },
+    "FR": {
+      "iva": [
+        [
+          "General",
+          0.2
+        ],
+        [
+          "Intermedio",
+          0.1
+        ],
+        [
+          "Reducido",
+          0.055
+        ],
+        [
+          "Particular",
+          0.021
+        ]
+      ],
+      "renta": "Escala progresiva por tramos: 0 %, 11 %, 30 %, 41 % y 45 %, aplicada por partes familiares (quotient familial). Además, contribuciones sociales sobre ciertas rentas.",
+      "sociedades": "25 % general; 15 % para pymes sobre los primeros 42.500 € de beneficio."
+    },
+    "IT": {
+      "iva": [
+        [
+          "General",
+          0.22
+        ],
+        [
+          "Reducido",
+          0.1
+        ],
+        [
+          "Reducido",
+          0.05
+        ],
+        [
+          "Superreducido",
+          0.04
+        ]
+      ],
+      "renta": "IRPEF 2026: 23 % hasta 28.000 €, 33 % de 28.000 a 50.000 € y 43 % por encima (Ley de Presupuestos 2026), más recargos regionales y municipales.",
+      "sociedades": "IRES 24 %, más IRAP (3,9 % con carácter general)."
+    },
+    "PT": {
+      "iva": [
+        [
+          "General (continente)",
+          0.23
+        ],
+        [
+          "Intermedio",
+          0.13
+        ],
+        [
+          "Reducido",
+          0.06
+        ]
+      ],
+      "renta": "IRS progresivo por tramos, con un tipo máximo del 48 % más la tasa de solidaridad en rentas muy altas.",
+      "sociedades": "IRC 19 % en 2026; 15 % sobre los primeros 50.000 € para pymes; más derramas municipal y estatal."
+    },
+    "NL": {
+      "iva": [
+        [
+          "General",
+          0.21
+        ],
+        [
+          "Reducido",
+          0.09
+        ]
+      ],
+      "renta": "Box 1 en 2026 (antes de la edad de jubilación): 35,75 % hasta 38.883 €, 37,56 % hasta 78.426 € y 49,50 % por encima. Box 2 y box 3 tributan aparte.",
+      "sociedades": "Vennootschapsbelasting: 19 % hasta 200.000 € y 25,8 % por encima."
+    },
+    "RO": {
+      "iva": [
+        [
+          "General",
+          0.21
+        ],
+        [
+          "Reducido",
+          0.11
+        ]
+      ],
+      "renta": "Impuesto sobre la renta del 10 % (tipo único), más contribuciones sociales.",
+      "sociedades": "Impuesto sobre beneficios del 16 %; las microempresas que cumplen los requisitos tributan el 1 % sobre ingresos."
+    },
+    "UE": {
+      "iva": [
+        [
+          "Mínimo general",
+          0.15
+        ],
+        [
+          "Mínimo reducido",
+          0.05
+        ]
+      ],
+      "renta": "La renta no está armonizada: cada país decide. Los convenios de doble imposición evitan pagar dos veces.",
+      "sociedades": "Impuesto mínimo global del 15 % (Pilar Dos) para grupos con ingresos de 750 millones de euros o más."
+    }
+  },
+  "cambios": [
+    {
+      "pais": "ES",
+      "titulo": "Cuotas de autónomos 2026",
+      "detalle": "Se mantienen las bases de 2025; el tipo sube al 31,5 % por el MEI (0,9 %). Cuota mínima entre unos 206 € y 607 € al mes según tramo.",
+      "afecta": [
+        "AUTONOMO",
+        "EXPERTO"
+      ]
+    },
+    {
+      "pais": "IT",
+      "titulo": "IRPEF: el segundo tramo baja al 33 %",
+      "detalle": "Desde el 1 de enero de 2026, 23 % hasta 28.000 €, 33 % hasta 50.000 € y 43 % por encima.",
+      "afecta": [
+        "PARTICULAR",
+        "AUTONOMO",
+        "EXPERTO"
+      ]
+    },
+    {
+      "pais": "PT",
+      "titulo": "IRC baja al 19 % en 2026",
+      "detalle": "15 % sobre los primeros 50.000 € para pymes. Prevista una bajada de un punto por año hasta 2028.",
+      "afecta": [
+        "EMPRESA",
+        "EXPERTO"
+      ]
+    },
+    {
+      "pais": "RO",
+      "titulo": "IVA del 21 % y tipo reducido único del 11 %",
+      "detalle": "En vigor desde el 1 de agosto de 2025; desaparecen los tipos del 5 % y del 9 %.",
+      "afecta": [
+        "AUTONOMO",
+        "EMPRESA",
+        "EXPERTO"
+      ]
+    },
+    {
+      "pais": "NL",
+      "titulo": "Nuevos tramos de box 1 en 2026",
+      "detalle": "35,75 % hasta 38.883 €, 37,56 % hasta 78.426 € y 49,50 % por encima.",
+      "afecta": [
+        "PARTICULAR",
+        "AUTONOMO",
+        "EXPERTO"
+      ]
+    }
+  ],
+  "festivos": [
+    "2026-01-01",
+    "2026-01-06",
+    "2026-04-03",
+    "2026-05-01",
+    "2026-08-15",
+    "2026-10-12",
+    "2026-11-01",
+    "2026-12-08",
+    "2026-12-25",
+    "2027-01-01",
+    "2027-01-06",
+    "2027-03-26",
+    "2027-05-01",
+    "2027-08-15",
+    "2027-10-12",
+    "2027-11-01",
+    "2027-12-06",
+    "2027-12-08",
+    "2027-12-25"
+  ],
+  "aviso": null
+}
