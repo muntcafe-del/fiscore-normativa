@@ -1,5 +1,56 @@
 {
-  "actualizado": "2026-12-14",
-  "pendientes": [],
-  "revisadas": []
+  "actualizado": "2026-12-15",
+  "pendientes": [
+    {
+      "id": "2026-12-15-convalidacion-rdl-43-2026",
+      "titulo": "Convalidación del Real Decreto-ley 43/2026",
+      "detalle": "Votación en el Congreso el 22 de diciembre de 2026. Si se deroga, revertir en normativa.json: gdjPct 0.05, gdjMax 2000 y VeriFactu 1-1-2027 (sociedades) / 1-7-2027 (autónomos).",
+      "fuente": "BOE-A-2026-24701 (BOE 25-11-2026)",
+      "fecha": "2026-12-22"
+    },
+    {
+      "id": "2027-01-01-pago130-19",
+      "titulo": "Pago fraccionado (modelo 130) al 19 % desde 2027",
+      "detalle": "El RDL 43/2026 fija el 19 % (en lugar del 20 %) si la cifra de negocios del último periodo declarado es inferior a 250.000 €, con efectos 1-1-2027 (primer pago: abril 2027). No se cambia pago130 hasta 2027 para no alterar el 4.º trimestre de 2026. Además: exención de pagos fraccionados con cifra de negocios < 85.000 € y cuota diferencial negativa, y nuevo régimen anual voluntario de IVA (< 85.000 €).",
+      "fuente": "BOE-A-2026-24701",
+      "fecha": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-autonomos-cuotas",
+      "titulo": "Cuotas de autónomos 2027",
+      "detalle": "El Gobierno anuncia que prorrogará los tramos y bases de 2026, pero no hay norma en el BOE. El MEI sube al 1 % en 2027 (tipo total 31,6 %): cambiar 'tipo' a 0.316 el 1-1-2027 cuando se confirme la norma de cotización.",
+      "fuente": "Prensa (Infobae/Europa Press, 4-12-2026); pendiente de BOE",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "2027-01-01-pt-oe2027",
+      "titulo": "Portugal: Orçamento do Estado 2027",
+      "detalle": "Aprobado en votación final global el 24-11-2026; pendiente de promulgación y publicación en el Diário da República. Revisar IRC e IRS de 2027.",
+      "fuente": "RTP, 24-11-2026",
+      "fecha": "2026-11-24"
+    },
+    {
+      "id": "2027-01-01-nl-belastingplan-2027",
+      "titulo": "Países Bajos: Belastingplan 2027",
+      "detalle": "Aprobado por la Tweede Kamer (baja el primer tramo de box 1); falta la votación de la Eerste Kamer a mediados de diciembre. Revisar tramos de box 1 de 2027.",
+      "fuente": "Eerste Kamer, expediente 37022",
+      "fecha": "2026-11"
+    },
+    {
+      "id": "2027-01-01-fr-plf-2027",
+      "titulo": "Francia: loi de finances 2027",
+      "detalle": "En tramitación parlamentaria; revisar la indexación del barème del impuesto sobre la renta cuando se publique en el Journal officiel.",
+      "fuente": "Assemblée nationale, PLF 2027",
+      "fecha": "2026-12"
+    }
+  ],
+  "revisadas": [
+    {
+      "id": "2026-12-15-irpf-smi-2027",
+      "titulo": "RDL 38/2026: deducción del IRPF para el SMI de 2027",
+      "detalle": "Nueva deducción en cuota de hasta 1.033,58 € para rendimientos del trabajo de hasta 18.004 €, con efectos 1-1-2027. Convalidado (BOE-A-2026-25021). No afecta a los campos actuales de normativa.json (reducción del art. 20 sin cambios); tener en cuenta para el ejercicio 2027.",
+      "fuente": "BOE-A-2026-24120",
+      "fecha": "2026-11-18"
+    }
+  ]
 }
