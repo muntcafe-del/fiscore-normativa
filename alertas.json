@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-19",
   "pendientes": [
     {
       "id": "2026-12-15-convalidacion-rdl-43-2026",
@@ -18,28 +18,28 @@
     {
       "id": "2027-01-01-autonomos-cuotas",
       "titulo": "Cuotas de autónomos 2027",
-      "detalle": "El Gobierno anuncia que prorrogará los tramos y bases de 2026, pero no hay norma en el BOE. El MEI sube al 1 % en 2027 (tipo total 31,6 %): cambiar 'tipo' a 0.316 el 1-1-2027 cuando se confirme la norma de cotización.",
-      "fuente": "Prensa (Infobae/Europa Press, 4-12-2026); pendiente de BOE",
-      "fecha": "2026-12-04"
+      "detalle": "Publicado el Real Decreto-ley 46/2026, de 15 de diciembre (BOE 16-12-2026): para 2027 se mantienen las tablas general y reducida de bases por tramos (las mismas cifras de 2025 y 2026) y la tarifa plana de 80 €; solo se actualizan las bases máximas de los tramos 14 y 15 (General 11 y 12) al tope del Régimen General de 2027 (en torno a 5.341 €/mes, cifra exacta por confirmar en el BOE). El MEI sube al 1 % (tipo total 31,6 %). El 1-1-2027: cambiar 'tipo' a 0.316 y baseMax de los tramos 14 y 15 al nuevo tope. Pendiente de convalidación en la Diputación Permanente del Congreso el 22-12-2026.",
+      "fuente": "Real Decreto-ley 46/2026 (BOE-A-2026-26373, BOE 16-12-2026)",
+      "fecha": "2026-12-16"
     },
     {
       "id": "2027-01-01-pt-oe2027",
       "titulo": "Portugal: Orçamento do Estado 2027",
-      "detalle": "Aprobado en votación final global el 24-11-2026; pendiente de promulgación y publicación en el Diário da República. Revisar IRC e IRS de 2027.",
+      "detalle": "Aprobado en votación final global el 24-11-2026; a 19-12-2026 sigue pendiente de promulgación y publicación en el Diário da República. Según lo aprobado, los límites de los escalones del IRS suben un 3,9 % con los mismos tipos y el IRC sigue la senda de bajada. Revisar IRC e IRS de 2027 cuando se publique la Lei.",
       "fuente": "RTP, 24-11-2026",
       "fecha": "2026-11-24"
     },
     {
       "id": "2027-01-01-nl-belastingplan-2027",
       "titulo": "Países Bajos: Belastingplan 2027",
-      "detalle": "Aprobado por la Tweede Kamer (baja el primer tramo de box 1); falta la votación de la Eerste Kamer a mediados de diciembre. Revisar tramos de box 1 de 2027.",
-      "fuente": "Eerste Kamer, expediente 37022",
-      "fecha": "2026-11"
+      "detalle": "Aprobado por la Eerste Kamer el 15-12-2026; entra en vigor el 1-1-2027 (pendiente de publicación en el Staatsblad). Box 1 en 2027 (menores de la edad AOW): 35,84 % hasta 39.337 €, 38,02 % hasta 80.819 € y 49,50 % por encima. Actualizar paises NL el 1-1-2027.",
+      "fuente": "Eerste Kamer, expediente 37022 (votación 15-12-2026)",
+      "fecha": "2026-12-15"
     },
     {
       "id": "2027-01-01-fr-plf-2027",
       "titulo": "Francia: loi de finances 2027",
-      "detalle": "En tramitación parlamentaria; revisar la indexación del barème del impuesto sobre la renta cuando se publique en el Journal officiel.",
+      "detalle": "Sigue en tramitación parlamentaria (sin publicación en el Journal officiel a 19-12-2026); revisar la indexación del barème del impuesto sobre la renta cuando se publique.",
       "fuente": "Assemblée nationale, PLF 2027",
       "fecha": "2026-12"
     }
