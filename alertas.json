@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "pendientes": [
     {
       "id": "2026-12-15-convalidacion-rdl-43-2026",
       "titulo": "Convalidación del Real Decreto-ley 43/2026",
-      "detalle": "Votación en el Congreso el 22 de diciembre de 2026. Si se deroga, revertir en normativa.json: gdjPct 0.05, gdjMax 2000 y VeriFactu 1-1-2027 (sociedades) / 1-7-2027 (autónomos).",
-      "fuente": "BOE-A-2026-24701 (BOE 25-11-2026)",
+      "detalle": "Incluido en el orden del día de la Diputación Permanente del Congreso (sesión n.º 13, martes 22-12-2026, 10:00 h), junto con los RDL 42, 44, 45 y 46/2026. A la hora de esta revisión aún no hay resultado. Si se deroga, revertir en normativa.json: gdjPct 0.05, gdjMax 2000 y VeriFactu 1-1-2027 (sociedades) / 1-7-2027 (autónomos).",
+      "fuente": "BOE-A-2026-24701 (BOE 25-11-2026); Congreso, orden del día DP n.º 13 (22-12-2026)",
       "fecha": "2026-12-22"
     },
     {
@@ -18,14 +18,14 @@
     {
       "id": "2027-01-01-autonomos-cuotas",
       "titulo": "Cuotas de autónomos 2027",
-      "detalle": "Publicado el Real Decreto-ley 46/2026, de 15 de diciembre (BOE 16-12-2026): para 2027 se mantienen las tablas general y reducida de bases por tramos (las mismas cifras de 2025 y 2026) y la tarifa plana de 80 €; solo se actualizan las bases máximas de los tramos 14 y 15 (General 11 y 12) al tope del Régimen General de 2027 (en torno a 5.341 €/mes, cifra exacta por confirmar en el BOE). El MEI sube al 1 % (tipo total 31,6 %). El 1-1-2027: cambiar 'tipo' a 0.316 y baseMax de los tramos 14 y 15 al nuevo tope. Pendiente de convalidación en la Diputación Permanente del Congreso el 22-12-2026.",
+      "detalle": "Publicado el Real Decreto-ley 46/2026, de 15 de diciembre (BOE 16-12-2026): para 2027 se mantienen las tablas general y reducida de bases por tramos (las mismas cifras de 2025 y 2026) y la tarifa plana de 80 €; solo se actualizan las bases máximas de los tramos 14 y 15 (General 11 y 12) al tope del Régimen General de 2027 (en torno a 5.341 €/mes, cifra exacta por confirmar en el BOE). El MEI sube al 1 % (tipo total 31,6 %). El 1-1-2027: cambiar 'tipo' a 0.316 y baseMax de los tramos 14 y 15 al nuevo tope. Se vota su convalidación en la Diputación Permanente del Congreso el 22-12-2026 a las 10:00 h (sin resultado a la hora de esta revisión).",
       "fuente": "Real Decreto-ley 46/2026 (BOE-A-2026-26373, BOE 16-12-2026)",
       "fecha": "2026-12-16"
     },
     {
       "id": "2027-01-01-pt-oe2027",
       "titulo": "Portugal: Orçamento do Estado 2027",
-      "detalle": "Aprobado en votación final global el 24-11-2026; el decreto de la Assembleia se envió a Belém el 15-12-2026 y el Presidente tiene 20 días para promulgarlo (8 para un posible envío al Tribunal Constitucional). A 21-12-2026 sigue sin promulgar ni publicar en el Diário da República; el Presidente lo está analizando con su Casa Civil y prevé decidir antes de Navidad. Según lo aprobado, los límites de los escalones del IRS suben un 3,9 % con los mismos tipos y el IRC sigue la senda de bajada. Revisar IRC e IRS de 2027 cuando se publique la Lei.",
+      "detalle": "Aprobado en votación final global el 24-11-2026; el decreto de la Assembleia se envió a Belém el 15-12-2026 y el Presidente tiene 20 días para promulgarlo (8 para un posible envío al Tribunal Constitucional). A 22-12-2026 sigue sin promulgar ni publicar en el Diário da República; el Presidente lo está analizando con su Casa Civil y prevé decidir antes de Navidad. Según lo aprobado, los límites de los escalones del IRS suben un 3,9 % con los mismos tipos y el IRC sigue la senda de bajada. Revisar IRC e IRS de 2027 cuando se publique la Lei.",
       "fuente": "RTP, 24-11-2026; Forbes Portugal / DN, 15-12-2026; ECO, 17-12-2026; RTP",
       "fecha": "2026-11-24"
     },
