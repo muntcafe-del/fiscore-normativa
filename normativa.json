@@ -1,7 +1,7 @@
 {
   "esquema": 1,
-  "version": "2026.12.15",
-  "revisada": "15 dic 2026",
+  "version": "2026.12.23",
+  "revisada": "23 dic 2026",
   "irpf": {
     "estatal": [
       [
@@ -342,7 +342,7 @@
     {
       "pais": "ES",
       "titulo": "VeriFactu se aplaza a octubre de 2028",
-      "detalle": "El Real Decreto-ley 43/2026 (BOE-A-2026-24701) liga VeriFactu al plazo de la factura electrónica: 6 de octubre de 2028 para sociedades y autónomos. Pendiente de convalidación en el Congreso (22 dic 2026).",
+      "detalle": "El Real Decreto-ley 43/2026 (BOE-A-2026-24701) liga VeriFactu al plazo de la factura electrónica: 6 de octubre de 2028 para sociedades y autónomos. Convalidado por la Diputación Permanente del Congreso el 22 de diciembre de 2026.",
       "afecta": [
         "AUTONOMO",
         "EMPRESA",
@@ -352,7 +352,7 @@
     {
       "pais": "ES",
       "titulo": "Gastos de difícil justificación: 10 % y máximo 3.000 € en 2026",
-      "detalle": "El Real Decreto-ley 43/2026 sube 5 puntos el porcentaje de la estimación directa simplificada en 2026 (del 5 % al 10 %) con tope de 3.000 €, y se aplica ya en el pago fraccionado del 4.º trimestre. Pendiente de convalidación (22 dic 2026).",
+      "detalle": "El Real Decreto-ley 43/2026 sube 5 puntos el porcentaje de la estimación directa simplificada en 2026 (del 5 % al 10 %) con tope de 3.000 €, y se aplica ya en el pago fraccionado del 4.º trimestre. Convalidado el 22 de diciembre de 2026.",
       "afecta": [
         "AUTONOMO",
         "EXPERTO"
@@ -428,7 +428,7 @@
     "2027-12-08",
     "2027-12-25"
   ],
-  "aviso": "Cambios del Real Decreto-ley 43/2026: VeriFactu se aplaza al 6 de octubre de 2028 y los gastos de difícil justificación de 2026 suben al 10 % (máx. 3.000 €). El Congreso vota su convalidación el 22 de diciembre.",
+  "aviso": "Cambios del Real Decreto-ley 43/2026: VeriFactu se aplaza al 6 de octubre de 2028 y los gastos de difícil justificación de 2026 suben al 10 % (máx. 3.000 €). El Congreso lo convalidó el 22 de diciembre de 2026, así que estos cambios son definitivos.",
   "espana": {
     "ivaGeneral": 21,
     "ivaTipos": [
@@ -477,7 +477,7 @@
     "pago130": 0.2,
     "gdjPct": 0.1,
     "gdjMax": 3000,
-    "verifactu": "VeriFactu se aplaza: el Real Decreto-ley 43/2026 (BOE 25-11-2026, en vigor desde el 26-11-2026) liga la obligación al plazo general de la factura electrónica (Real Decreto 238/2026), que vence el 6 de octubre de 2028 para sociedades y autónomos. El Congreso vota su convalidación el 22 de diciembre de 2026; si no se convalida, volverían el 1 de enero de 2027 (sociedades) y el 1 de julio de 2027 (autónomos)."
+    "verifactu": "VeriFactu se aplaza: el Real Decreto-ley 43/2026 (BOE 25-11-2026, en vigor desde el 26-11-2026) liga la obligación al plazo general de la factura electrónica (Real Decreto 238/2026), que vence el 6 de octubre de 2028 para sociedades y autónomos. La Diputación Permanente del Congreso lo convalidó el 22 de diciembre de 2026, por lo que el aplazamiento es definitivo."
   },
   "inhabiles": {
     "fuente": "Calendarios oficiales de días inhábiles de 2026 (BOE-A-2025-23702) y 2027 (BOE-A-2026-23826).",
@@ -541,19 +541,25 @@
   },
   "apps": {
     "rienda": {
-      "verifactu": "VeriFactu se aplaza: el Real Decreto-ley 43/2026 (BOE 25-11-2026, en vigor desde el 26-11-2026) liga la obligación al plazo general de la factura electrónica (Real Decreto 238/2026), que vence el 6 de octubre de 2028 para sociedades y autónomos. El Congreso vota su convalidación el 22 de diciembre de 2026; si no se convalida, volverían el 1 de enero de 2027 (sociedades) y el 1 de julio de 2027 (autónomos). RIENDA lo conectará antes de esa fecha.",
+      "verifactu": "VeriFactu se aplaza: el Real Decreto-ley 43/2026 (BOE 25-11-2026, en vigor desde el 26-11-2026) liga la obligación al plazo general de la factura electrónica (Real Decreto 238/2026), que vence el 6 de octubre de 2028 para sociedades y autónomos. La Diputación Permanente del Congreso lo convalidó el 22 de diciembre de 2026, por lo que el aplazamiento es definitivo. RIENDA lo conectará antes de esa fecha.",
       "avisos": [
+        {
+          "id": "2026-12-23-rdl43-convalidado",
+          "fecha": "23/12/2026",
+          "titulo": "Confirmado: VeriFactu en octubre de 2028 y gastos de difícil justificación al 10 %",
+          "texto": "El Congreso convalidó el 22 de diciembre el Real Decreto-ley 43/2026. Queda confirmado que VeriFactu será obligatorio para autónomas el 6 de octubre de 2028 y que en 2026 puedes deducir el 10 % de gastos de difícil justificación (máx. 3.000 €). Desde enero de 2027 el pago fraccionado (modelo 130) baja al 19 % si facturas menos de 250.000 € y llega un IVA anual voluntario si facturas 85.000 € o menos."
+        },
         {
           "id": "2026-12-15-verifactu-2028",
           "fecha": "15/12/2026",
           "titulo": "VeriFactu se retrasa hasta octubre de 2028",
-          "texto": "El Real Decreto-ley 43/2026 (BOE del 25 de noviembre) aplaza VeriFactu: para autónomas pasa a ser obligatorio el 6 de octubre de 2028, a la vez que la factura electrónica. Falta que el Congreso lo convalide el 22 de diciembre; si no lo hace, volvería la fecha del 1 de julio de 2027. Te avisaremos aquí."
+          "texto": "El Real Decreto-ley 43/2026 (BOE del 25 de noviembre) aplaza VeriFactu: para autónomas pasa a ser obligatorio el 6 de octubre de 2028, a la vez que la factura electrónica. El Congreso lo convalidó el 22 de diciembre de 2026, así que la nueva fecha es definitiva."
         },
         {
           "id": "2026-12-15-gastos-dificil-justificacion",
           "fecha": "15/12/2026",
           "titulo": "Gastos de difícil justificación: 10 % en 2026 (máx. 3.000 €)",
-          "texto": "Si estás en estimación directa simplificada, en la renta de 2026 y en el pago fraccionado del 4.º trimestre de 2026 puedes deducir el 10 % del rendimiento neto en lugar del 5 %, con un máximo de 3.000 € (antes 2.000 €). Lo fija el Real Decreto-ley 43/2026, pendiente de convalidación el 22 de diciembre."
+          "texto": "Si estás en estimación directa simplificada, en la renta de 2026 y en el pago fraccionado del 4.º trimestre de 2026 puedes deducir el 10 % del rendimiento neto en lugar del 5 %, con un máximo de 3.000 € (antes 2.000 €). Lo fija el Real Decreto-ley 43/2026, convalidado por el Congreso el 22 de diciembre de 2026."
         },
         {
           "id": "2026-12-13-verifactu",

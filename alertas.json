@@ -1,32 +1,25 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "pendientes": [
-    {
-      "id": "2026-12-15-convalidacion-rdl-43-2026",
-      "titulo": "Convalidación del Real Decreto-ley 43/2026",
-      "detalle": "Incluido en el orden del día de la Diputación Permanente del Congreso (sesión n.º 13, martes 22-12-2026, 10:00 h), junto con los RDL 42, 44, 45 y 46/2026. A la hora de esta revisión aún no hay resultado. Si se deroga, revertir en normativa.json: gdjPct 0.05, gdjMax 2000 y VeriFactu 1-1-2027 (sociedades) / 1-7-2027 (autónomos).",
-      "fuente": "BOE-A-2026-24701 (BOE 25-11-2026); Congreso, orden del día DP n.º 13 (22-12-2026)",
-      "fecha": "2026-12-22"
-    },
     {
       "id": "2027-01-01-pago130-19",
       "titulo": "Pago fraccionado (modelo 130) al 19 % desde 2027",
-      "detalle": "El RDL 43/2026 fija el 19 % (en lugar del 20 %) si la cifra de negocios del último periodo declarado es inferior a 250.000 €, con efectos 1-1-2027 (primer pago: abril 2027). No se cambia pago130 hasta 2027 para no alterar el 4.º trimestre de 2026. Además: exención de pagos fraccionados con cifra de negocios < 85.000 € y cuota diferencial negativa, y nuevo régimen anual voluntario de IVA (< 85.000 €).",
+      "detalle": "El RDL 43/2026 fija el 19 % (en lugar del 20 %) si la cifra de negocios del último periodo declarado es inferior a 250.000 €, con efectos 1-1-2027 (primer pago: abril 2027). No se cambia pago130 hasta 2027 para no alterar el 4.º trimestre de 2026. Además: exención de pagos fraccionados con cifra de negocios < 85.000 € y cuota diferencial negativa, y nuevo régimen anual voluntario de IVA (< 85.000 €). RDL 43/2026 convalidado el 22-12-2026: cambiar pago130 a 0.19 el 1-1-2027.",
       "fuente": "BOE-A-2026-24701",
       "fecha": "2027-01-01"
     },
     {
       "id": "2027-01-01-autonomos-cuotas",
       "titulo": "Cuotas de autónomos 2027",
-      "detalle": "Publicado el Real Decreto-ley 46/2026, de 15 de diciembre (BOE 16-12-2026): para 2027 se mantienen las tablas general y reducida de bases por tramos (las mismas cifras de 2025 y 2026) y la tarifa plana de 80 €; solo se actualizan las bases máximas de los tramos 14 y 15 (General 11 y 12) al tope del Régimen General de 2027 (en torno a 5.341 €/mes, cifra exacta por confirmar en el BOE). El MEI sube al 1 % (tipo total 31,6 %). El 1-1-2027: cambiar 'tipo' a 0.316 y baseMax de los tramos 14 y 15 al nuevo tope. Se vota su convalidación en la Diputación Permanente del Congreso el 22-12-2026 a las 10:00 h (sin resultado a la hora de esta revisión).",
-      "fuente": "Real Decreto-ley 46/2026 (BOE-A-2026-26373, BOE 16-12-2026)",
-      "fecha": "2026-12-16"
+      "detalle": "Real Decreto-ley 46/2026, de 15 de diciembre (BOE 16-12-2026), convalidado por la Diputación Permanente el 22-12-2026. Para 2027 se mantienen las tablas general y reducida (mismas cifras de 2025 y 2026) y la tarifa plana de 80 €; las bases máximas de los tramos 14 y 15 suben al tope de 2027, 5.340,90 €/mes según la prensa especializada (no se ha podido leer el BOE desde esta revisión para confirmarlo). El MEI sube al 1 % (tipo total 31,6 %). El 1-1-2027: cambiar 'tipo' a 0.316 y baseMax de los tramos 14 y 15 a 5340.90, tras comprobar la cifra en el BOE.",
+      "fuente": "Real Decreto-ley 46/2026 (BOE-A-2026-26373, BOE 16-12-2026); Pymes y Autónomos, 22-12-2026; Congreso, DP n.º 13",
+      "fecha": "2026-12-22"
     },
     {
       "id": "2027-01-01-pt-oe2027",
       "titulo": "Portugal: Orçamento do Estado 2027",
-      "detalle": "Aprobado en votación final global el 24-11-2026; el decreto de la Assembleia se envió a Belém el 15-12-2026 y el Presidente tiene 20 días para promulgarlo (8 para un posible envío al Tribunal Constitucional). A 22-12-2026 sigue sin promulgar ni publicar en el Diário da República; el Presidente lo está analizando con su Casa Civil y prevé decidir antes de Navidad. Según lo aprobado, los límites de los escalones del IRS suben un 3,9 % con los mismos tipos y el IRC sigue la senda de bajada. Revisar IRC e IRS de 2027 cuando se publique la Lei.",
-      "fuente": "RTP, 24-11-2026; Forbes Portugal / DN, 15-12-2026; ECO, 17-12-2026; RTP",
+      "detalle": "Aprobado en votación final global el 24-11-2026; el decreto de la Assembleia se envió a Belém el 15-12-2026 y el Presidente tiene 20 días para promulgarlo (8 para un posible envío al Tribunal Constitucional). A 23-12-2026 sigue sin promulgar: el Presidente afirma tener la decisión «completamente tomada» y la anunciará como tarde el miércoles 23-12. Según lo aprobado, los límites de los escalones del IRS suben un 3,9 % con los mismos tipos y el IRC sigue la senda de bajada. Revisar IRC e IRS de 2027 cuando se publique la Lei.",
+      "fuente": "RTP, 24-11-2026; Forbes Portugal / DN, 15-12-2026; ECO, 17-12-2026; RTP; ECO / RTP / DN, 22-12-2026",
       "fecha": "2026-11-24"
     },
     {
@@ -39,12 +32,19 @@
     {
       "id": "2027-01-01-fr-plf-2027",
       "titulo": "Francia: loi de finances 2027",
-      "detalle": "Adoptada definitivamente el 18-12-2026 tras rechazarse las mociones de censura (49.3). Pendiente de la decisión del Conseil constitutionnel (recurso anunciado por el Gobierno y varios grupos) y de su publicación en el Journal officiel antes del 31-12. Barème 2027 (rentas de 2026) indexado un 2,2 %: 0 % hasta 11.855 €, 11 % hasta 30.230 €, 30 % hasta 86.438 €, 41 % hasta 185.919 € y 45 % por encima. Los tipos (0/11/30/41/45 %), el IS (25 %/15 %) y la TVA no cambian, así que normativa.json no debería necesitar cambios; confirmar con el texto publicado.",
-      "fuente": "Assemblée nationale, PLF 2027; Légifiscal, 19-12-2026",
+      "detalle": "Adoptada definitivamente el 18-12-2026 tras rechazarse las mociones de censura (49.3). Pendiente de la decisión del Conseil constitutionnel (asunto 2026-919 DC; seis recursos, del Primer ministro y de varios grupos) y de su publicación en el Journal officiel antes del 31-12. Barème 2027 (rentas de 2026) indexado un 2,2 %: 0 % hasta 11.855 €, 11 % hasta 30.230 €, 30 % hasta 86.438 €, 41 % hasta 185.919 € y 45 % por encima. Los tipos (0/11/30/41/45 %), el IS (25 %/15 %) y la TVA no cambian, así que normativa.json no debería necesitar cambios; confirmar con el texto publicado.",
+      "fuente": "Assemblée nationale, PLF 2027; Légifiscal, 19-12-2026; Légifiscal (6 saisines), dic. 2026",
       "fecha": "2026-12-18"
     }
   ],
   "revisadas": [
+    {
+      "id": "2026-12-15-convalidacion-rdl-43-2026",
+      "titulo": "Convalidación del Real Decreto-ley 43/2026",
+      "detalle": "Convalidado por la Diputación Permanente del Congreso el 22-12-2026 (junto con los RDL 42, 44, 45 y 46/2026; 36 votos a favor). Se mantienen en normativa.json VeriFactu (6-10-2028) y gdjPct 0.10 / gdjMax 3000; textos actualizados en la versión 2026.12.23. Pendiente solo la publicación de la resolución de convalidación en el BOE.",
+      "fuente": "BOE-A-2026-24701; Congreso, DP n.º 13 (22-12-2026); e-autonomos.es y Noticias Obreras, 22-12-2026",
+      "fecha": "2026-12-22"
+    },
     {
       "id": "2026-12-15-irpf-smi-2027",
       "titulo": "RDL 38/2026: deducción del IRPF para el SMI de 2027",
