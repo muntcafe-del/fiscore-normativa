@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "pendientes": [
     {
       "id": "2027-01-01-pago130-19",
@@ -18,8 +18,8 @@
     {
       "id": "2027-01-01-pt-oe2027",
       "titulo": "Portugal: Orçamento do Estado 2027",
-      "detalle": "Aprobado en votación final global el 24-11-2026; el decreto de la Assembleia se envió a Belém el 15-12-2026 y el Presidente tiene 20 días para promulgarlo (8 para un posible envío al Tribunal Constitucional). A 23-12-2026 sigue sin promulgar: el Presidente afirma tener la decisión «completamente tomada» y la anunciará como tarde el miércoles 23-12. Según lo aprobado, los límites de los escalones del IRS suben un 3,9 % con los mismos tipos y el IRC sigue la senda de bajada. Revisar IRC e IRS de 2027 cuando se publique la Lei.",
-      "fuente": "RTP, 24-11-2026; Forbes Portugal / DN, 15-12-2026; ECO, 17-12-2026; RTP; ECO / RTP / DN, 22-12-2026",
+      "detalle": "Promulgado por el Presidente de la República el 23-12-2026, con petición de fiscalización sucesiva al Tribunal Constitucional de tres normas que no afectan a normativa.json (IVA 0 % de alimentos esenciales y rentas moderadas al 10 % del art. 106.1, plusvalías por venta de vivienda en el art. 10.34-36 del CIRS y retransmisión de toros por la RTP). Pendiente de publicación en el Diário da República. En 2027 el IRC general baja del 19 % al 18 % (calendario de la ley de 2025) y se mantiene el 15 % sobre los primeros 50.000 € para pymes; los límites de los escalones del IRS suben un 3,9 % con los mismos tipos. El 1-1-2027: cambiar paises.PT.sociedades a «IRC 18 % en 2027» y añadir un aviso.",
+      "fuente": "Presidência da República, 23-12-2026; Executive Digest / TSF / DN / Euronews, 23-12-2026; RTP, 24-11-2026",
       "fecha": "2026-11-24"
     },
     {
@@ -32,7 +32,7 @@
     {
       "id": "2027-01-01-fr-plf-2027",
       "titulo": "Francia: loi de finances 2027",
-      "detalle": "Adoptada definitivamente el 18-12-2026 tras rechazarse las mociones de censura (49.3). Pendiente de la decisión del Conseil constitutionnel (asunto 2026-919 DC; seis recursos, del Primer ministro y de varios grupos) y de su publicación en el Journal officiel antes del 31-12. Barème 2027 (rentas de 2026) indexado un 2,2 %: 0 % hasta 11.855 €, 11 % hasta 30.230 €, 30 % hasta 86.438 €, 41 % hasta 185.919 € y 45 % por encima. Los tipos (0/11/30/41/45 %), el IS (25 %/15 %) y la TVA no cambian, así que normativa.json no debería necesitar cambios; confirmar con el texto publicado.",
+      "detalle": "Adoptada definitivamente el 18-12-2026 tras rechazarse las mociones de censura (49.3). Pendiente de la decisión del Conseil constitutionnel (asunto 2026-919 DC; seis recursos presentados el 21-12-2026; plazo máximo 21-01-2027; a 24-12-2026 aún sin decisión) y de su publicación en el Journal officiel antes del 31-12. Barème 2027 (rentas de 2026) indexado un 2,2 %: 0 % hasta 11.855 €, 11 % hasta 30.230 €, 30 % hasta 86.438 €, 41 % hasta 185.919 € y 45 % por encima. Los tipos (0/11/30/41/45 %), el IS (25 %/15 %) y la TVA no cambian, así que normativa.json no debería necesitar cambios; confirmar con el texto publicado.",
       "fuente": "Assemblée nationale, PLF 2027; Légifiscal, 19-12-2026; Légifiscal (6 saisines), dic. 2026",
       "fecha": "2026-12-18"
     }
