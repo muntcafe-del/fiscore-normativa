@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "pendientes": [
     {
       "id": "2027-01-01-pago130-19",
@@ -11,14 +11,14 @@
     {
       "id": "2027-01-01-autonomos-cuotas",
       "titulo": "Cuotas de autónomos 2027",
-      "detalle": "Real Decreto-ley 46/2026, de 15 de diciembre (BOE 16-12-2026), convalidado por la Diputación Permanente el 22-12-2026. Para 2027 se mantienen las tablas general y reducida (mismas cifras de 2025 y 2026) y la tarifa plana de 80 €; las bases máximas de los tramos 14 y 15 suben al tope de 2027, 5.340,90 €/mes según la prensa especializada (tramos 11 y 12 de la tabla general = tramos 14 y 15 de normativa.json; confirmado también por El Derecho, 16-12-2026) (no se ha podido leer el BOE desde esta revisión para confirmarlo). El MEI sube al 1 % (tipo total 31,6 %). El 1-1-2027: cambiar 'tipo' a 0.316 y baseMax de los tramos 14 y 15 a 5340.90, tras comprobar la cifra en el BOE.",
-      "fuente": "Real Decreto-ley 46/2026 (BOE-A-2026-26373, BOE 16-12-2026); Pymes y Autónomos, 22-12-2026; Congreso, DP n.º 13",
+      "detalle": "Real Decreto-ley 46/2026, de 15 de diciembre (BOE 16-12-2026), convalidado por la Diputación Permanente el 22-12-2026. Para 2027 se mantienen las tablas general y reducida (mismas cifras de 2025 y 2026) y la tarifa plana de 80 €; las bases máximas de los tramos 14 y 15 suben al tope de 2027, 5.340,90 €/mes según la prensa especializada (tramos 11 y 12 de la tabla general = tramos 14 y 15 de normativa.json; confirmado también por El Derecho, 16-12-2026). Revisión 26-12-2026: el texto consolidado del BOE confirma la cuota reducida de 80 € y que la base máxima de los tramos 11 y 12 de la tabla general «se actualizará de acuerdo con el tope máximo» del Régimen General (art. 19.3 LGSS), pero no recoge la cifra en euros ni el porcentaje del MEI (remite a la DT 43.ª LGSS): confirmar 5.340,90 € con la orden de cotización de 2027. El MEI sube al 1 % (tipo total 31,6 %). El 1-1-2027: cambiar 'tipo' a 0.316 y baseMax de los tramos 14 y 15 a 5340.90, tras comprobar la cifra en el BOE.",
+      "fuente": "Real Decreto-ley 46/2026 (BOE-A-2026-26373, BOE 16-12-2026); Pymes y Autónomos, 22-12-2026; Congreso, DP n.º 13; BOE-A-2026-26373 (texto consolidado, consultado 26-12-2026)",
       "fecha": "2026-12-22"
     },
     {
       "id": "2027-01-01-pt-oe2027",
       "titulo": "Portugal: Orçamento do Estado 2027",
-      "detalle": "Promulgado por el Presidente de la República el 23-12-2026, con petición de fiscalización sucesiva al Tribunal Constitucional de tres normas que no afectan a normativa.json (IVA 0 % de alimentos esenciales y rentas moderadas al 10 % del art. 106.1, plusvalías por venta de vivienda en el art. 10.34-36 del CIRS y retransmisión de toros por la RTP). Pendiente de publicación en el Diário da República. En 2027 el IRC general baja del 19 % al 18 % (calendario de la ley de 2025) y se mantiene el 15 % sobre los primeros 50.000 € para pymes; los límites de los escalones del IRS suben un 3,9 % con los mismos tipos. El 1-1-2027: cambiar paises.PT.sociedades a «IRC 18 % en 2027» y añadir un aviso.",
+      "detalle": "Promulgado por el Presidente de la República el 23-12-2026, con petición de fiscalización sucesiva al Tribunal Constitucional de tres normas que no afectan a normativa.json (IVA 0 % de alimentos esenciales y rentas moderadas al 10 % del art. 106.1, plusvalías por venta de vivienda en el art. 10.34-36 del CIRS y retransmisión de toros por la RTP). Pendiente de publicación en el Diário da República (a 26-12-2026 no consta publicada). En 2027 el IRC general baja del 19 % al 18 % (calendario de la ley de 2025) y se mantiene el 15 % sobre los primeros 50.000 € para pymes; los límites de los escalones del IRS suben un 3,9 % con los mismos tipos. El 1-1-2027: cambiar paises.PT.sociedades a «IRC 18 % en 2027» y añadir un aviso.",
       "fuente": "Presidência da República, 23-12-2026; Executive Digest / TSF / DN / Euronews, 23-12-2026; RTP, 24-11-2026",
       "fecha": "2026-11-24"
     },
@@ -32,12 +32,19 @@
     {
       "id": "2027-01-01-fr-plf-2027",
       "titulo": "Francia: loi de finances 2027",
-      "detalle": "Adoptada definitivamente el 18-12-2026 tras rechazarse las mociones de censura (49.3). Pendiente de la decisión del Conseil constitutionnel (asunto 2026-919 DC; seis recursos presentados el 21-12-2026; plazo máximo 21-01-2027; a 25-12-2026 aún sin decisión, sigue en «affaires en instance») y de su publicación en el Journal officiel antes del 31-12. Barème 2027 (rentas de 2026) indexado un 2,2 %: 0 % hasta 11.855 €, 11 % hasta 30.230 €, 30 % hasta 86.438 €, 41 % hasta 185.919 € y 45 % por encima. Los tipos (0/11/30/41/45 %), el IS (25 %/15 %) y la TVA no cambian, así que normativa.json no debería necesitar cambios; confirmar con el texto publicado.",
+      "detalle": "Adoptada definitivamente el 18-12-2026 tras rechazarse las mociones de censura (49.3). Pendiente de la decisión del Conseil constitutionnel (asunto 2026-919 DC; seis recursos presentados el 21-12-2026; plazo máximo 21-01-2027; a 26-12-2026 aún sin decisión publicada, sigue en «affaires en instance») y de su publicación en el Journal officiel antes del 31-12. Barème 2027 (rentas de 2026) indexado un 2,2 %: 0 % hasta 11.855 €, 11 % hasta 30.230 €, 30 % hasta 86.438 €, 41 % hasta 185.919 € y 45 % por encima. Los tipos (0/11/30/41/45 %), el IS (25 %/15 %) y la TVA no cambian, así que normativa.json no debería necesitar cambios; confirmar con el texto publicado.",
       "fuente": "Assemblée nationale, PLF 2027; Légifiscal, 19-12-2026; Légifiscal (6 saisines), dic. 2026",
       "fecha": "2026-12-18"
     }
   ],
   "revisadas": [
+    {
+      "id": "2026-12-22-rdl-47-2026",
+      "titulo": "Real Decreto-ley 47/2026 (escudo antiopas y moratoria societaria)",
+      "detalle": "Publicado en el BOE el 22-12-2026 y en vigor el 23-12-2026. Prorroga hasta el 31-12-2027 el control de inversiones extranjeras de la UE/AELC y la exclusión de las pérdidas de 2020-2021 de la causa de disolución. Sin medidas de IVA, IRPF, retenciones ni cuotas de autónomos: no afecta a normativa.json.",
+      "fuente": "BOE-A-2026-26785; Cuatrecasas, dic. 2026",
+      "fecha": "2026-12-22"
+    },
     {
       "id": "2026-12-15-convalidacion-rdl-43-2026",
       "titulo": "Convalidación del Real Decreto-ley 43/2026",
