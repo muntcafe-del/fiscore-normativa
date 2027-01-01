@@ -1,7 +1,7 @@
 {
   "esquema": 1,
-  "version": "2026.12.23",
-  "revisada": "23 dic 2026",
+  "version": "2027.01.01",
+  "revisada": "1 ene 2027",
   "irpf": {
     "estatal": [
       [
@@ -75,7 +75,7 @@
     "otrosGastos": 2000
   },
   "autonomos": {
-    "tipo": 0.315,
+    "tipo": 0.316,
     "tarifaPlana": 80,
     "tramos": [
       [
@@ -274,7 +274,7 @@
           0.04
         ]
       ],
-      "renta": "IRPEF 2026: 23 % hasta 28.000 €, 33 % de 28.000 a 50.000 € y 43 % por encima (Ley de Presupuestos 2026), más recargos regionales y municipales.",
+      "renta": "IRPEF 2027: 23 % hasta 28.000 €, 33 % de 28.000 a 55.000 € y 43 % por encima (Legge 242/2026, solo para 2027), más recargos regionales y municipales.",
       "sociedades": "IRES 24 %, más IRAP (3,9 % con carácter general)."
     },
     "PT": {
@@ -293,7 +293,7 @@
         ]
       ],
       "renta": "IRS progresivo por tramos, con un tipo máximo del 48 % más la tasa de solidaridad en rentas muy altas.",
-      "sociedades": "IRC 19 % en 2026; 15 % sobre los primeros 50.000 € para pymes; más derramas municipal y estatal."
+      "sociedades": "IRC 18 % en 2027; 15 % sobre los primeros 50.000 € para pymes; más derramas municipal y estatal."
     },
     "NL": {
       "iva": [
@@ -306,7 +306,7 @@
           0.09
         ]
       ],
-      "renta": "Box 1 en 2026 (antes de la edad de jubilación): 35,75 % hasta 38.883 €, 37,56 % hasta 78.426 € y 49,50 % por encima. Box 2 y box 3 tributan aparte.",
+      "renta": "Box 1 en 2027 (antes de la edad de jubilación): 35,84 % hasta 39.337 €, 38,02 % hasta 80.819 € y 49,50 % por encima. Box 2 y box 3 tributan aparte.",
       "sociedades": "Vennootschapsbelasting: 19 % hasta 200.000 € y 25,8 % por encima."
     },
     "RO": {
@@ -341,8 +341,26 @@
   "cambios": [
     {
       "pais": "ES",
+      "titulo": "Pago fraccionado (modelo 130) al 19 % desde 2027",
+      "detalle": "El Real Decreto-ley 43/2026 (BOE-A-2026-24701), convalidado el 22 de diciembre de 2026, baja el pago fraccionado del 20 % al 19 % si la cifra de negocios del último periodo declarado es inferior a 250.000 €. Se aplica desde el primer trimestre de 2027 (pago de abril).",
+      "afecta": [
+        "AUTONOMO",
+        "EXPERTO"
+      ]
+    },
+    {
+      "pais": "ES",
+      "titulo": "Cuotas de autónomos 2027: tipo del 31,6 %",
+      "detalle": "El Real Decreto-ley 46/2026 mantiene las tablas de 2025 y 2026 y la tarifa plana de 80 €. El MEI sube al 1 % (DT 43.ª LGSS), así que el tipo pasa al 31,6 %. La base máxima de los dos últimos tramos subirá con el tope de 2027 cuando se publique la orden de cotización.",
+      "afecta": [
+        "AUTONOMO",
+        "EXPERTO"
+      ]
+    },
+    {
+      "pais": "ES",
       "titulo": "VeriFactu se aplaza a octubre de 2028",
-      "detalle": "El Real Decreto-ley 43/2026 (BOE-A-2026-24701) liga VeriFactu al plazo de la factura electrónica: 6 de octubre de 2028 para sociedades y autónomos. Convalidado por la Diputación Permanente del Congreso el 22 de diciembre de 2026.",
+      "detalle": "El Real Decreto-ley 43/2026 liga VeriFactu al plazo de la factura electrónica: 6 de octubre de 2028 para sociedades y autónomos. Convalidado el 22 de diciembre de 2026.",
       "afecta": [
         "AUTONOMO",
         "EMPRESA",
@@ -352,16 +370,7 @@
     {
       "pais": "ES",
       "titulo": "Gastos de difícil justificación: 10 % y máximo 3.000 € en 2026",
-      "detalle": "El Real Decreto-ley 43/2026 sube 5 puntos el porcentaje de la estimación directa simplificada en 2026 (del 5 % al 10 %) con tope de 3.000 €, y se aplica ya en el pago fraccionado del 4.º trimestre. Convalidado el 22 de diciembre de 2026.",
-      "afecta": [
-        "AUTONOMO",
-        "EXPERTO"
-      ]
-    },
-    {
-      "pais": "ES",
-      "titulo": "Cuotas de autónomos 2026",
-      "detalle": "Se mantienen las bases de 2025; el tipo sube al 31,5 % por el MEI (0,9 %). Cuota mínima entre unos 206 € y 607 € al mes según tramo.",
+      "detalle": "Para la renta de 2026 en estimación directa simplificada (Real Decreto-ley 43/2026).",
       "afecta": [
         "AUTONOMO",
         "EXPERTO"
@@ -369,8 +378,8 @@
     },
     {
       "pais": "IT",
-      "titulo": "IRPEF: el segundo tramo baja al 33 %",
-      "detalle": "Desde el 1 de enero de 2026, 23 % hasta 28.000 €, 33 % hasta 50.000 € y 43 % por encima.",
+      "titulo": "IRPEF 2027: el tramo del 33 % llega hasta 55.000 €",
+      "detalle": "La Legge 30 dicembre 2026, n. 242 fija para 2027: 23 % hasta 28.000 €, 33 % de 28.000 a 55.000 € y 43 % por encima.",
       "afecta": [
         "PARTICULAR",
         "AUTONOMO",
@@ -379,10 +388,20 @@
     },
     {
       "pais": "PT",
-      "titulo": "IRC baja al 19 % en 2026",
-      "detalle": "15 % sobre los primeros 50.000 € para pymes. Prevista una bajada de un punto por año hasta 2028.",
+      "titulo": "IRC baja al 18 % en 2027",
+      "detalle": "15 % sobre los primeros 50.000 € para pymes (art. 87.º CIRC, Lei n.º 64/2025). Prevista otra bajada al 17 % en 2028.",
       "afecta": [
         "EMPRESA",
+        "EXPERTO"
+      ]
+    },
+    {
+      "pais": "NL",
+      "titulo": "Nuevos tramos de box 1 en 2027",
+      "detalle": "Belastingplan 2027 (Stb. 2026, 484): 35,84 % hasta 39.337 €, 38,02 % hasta 80.819 € y 49,50 % por encima.",
+      "afecta": [
+        "PARTICULAR",
+        "AUTONOMO",
         "EXPERTO"
       ]
     },
@@ -393,16 +412,6 @@
       "afecta": [
         "AUTONOMO",
         "EMPRESA",
-        "EXPERTO"
-      ]
-    },
-    {
-      "pais": "NL",
-      "titulo": "Nuevos tramos de box 1 en 2026",
-      "detalle": "35,75 % hasta 38.883 €, 37,56 % hasta 78.426 € y 49,50 % por encima.",
-      "afecta": [
-        "PARTICULAR",
-        "AUTONOMO",
         "EXPERTO"
       ]
     }
@@ -428,7 +437,7 @@
     "2027-12-08",
     "2027-12-25"
   ],
-  "aviso": "Cambios del Real Decreto-ley 43/2026: VeriFactu se aplaza al 6 de octubre de 2028 y los gastos de difícil justificación de 2026 suben al 10 % (máx. 3.000 €). El Congreso lo convalidó el 22 de diciembre de 2026, así que estos cambios son definitivos.",
+  "aviso": "Novedades de 2027: el pago fraccionado (modelo 130) baja al 19 % si facturas menos de 250.000 € y el tipo de cotización de autónomos sube al 31,6 % (MEI del 1 %). También se actualizan Italia, Portugal y Países Bajos.",
   "espana": {
     "ivaGeneral": 21,
     "ivaTipos": [
@@ -474,7 +483,7 @@
       2,
       1
     ],
-    "pago130": 0.2,
+    "pago130": 0.19,
     "gdjPct": 0.1,
     "gdjMax": 3000,
     "verifactu": "VeriFactu se aplaza: el Real Decreto-ley 43/2026 (BOE 25-11-2026, en vigor desde el 26-11-2026) liga la obligación al plazo general de la factura electrónica (Real Decreto 238/2026), que vence el 6 de octubre de 2028 para sociedades y autónomos. La Diputación Permanente del Congreso lo convalidó el 22 de diciembre de 2026, por lo que el aplazamiento es definitivo."
@@ -543,6 +552,12 @@
     "rienda": {
       "verifactu": "VeriFactu se aplaza: el Real Decreto-ley 43/2026 (BOE 25-11-2026, en vigor desde el 26-11-2026) liga la obligación al plazo general de la factura electrónica (Real Decreto 238/2026), que vence el 6 de octubre de 2028 para sociedades y autónomos. La Diputación Permanente del Congreso lo convalidó el 22 de diciembre de 2026, por lo que el aplazamiento es definitivo. RIENDA lo conectará antes de esa fecha.",
       "avisos": [
+        {
+          "id": "2027-01-01-novedades-2027",
+          "fecha": "01/01/2027",
+          "titulo": "Desde hoy: modelo 130 al 19 % y cotización al 31,6 %",
+          "texto": "Desde el 1 de enero de 2027 el pago fraccionado del modelo 130 es del 19 % (antes 20 %) si tu cifra de negocios es inferior a 250.000 €; el primer pago con el nuevo tipo es el de abril. La cuota de autónomos sigue con las mismas tablas y la tarifa plana de 80 €, pero el tipo sube al 31,6 % por el MEI, así que tu cuota sube unos euros al mes."
+        },
         {
           "id": "2026-12-23-rdl43-convalidado",
           "fecha": "23/12/2026",
